@@ -1,0 +1,21 @@
+---
+import { type CollectionEntry, getCollection } from 'astro:content';
+import AlbumPost from '../../layouts/AlbumPost.astro';
+import { render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const albums = await getCollection('albums');
+  return albums.map((album) => ({
+    params: { slug: album.id },
+    props: album,
+  }));
+}
+
+type Props = CollectionEntry<'albums'>;
+const album = Astro.props;
+const { Content } = await render(album);
+---
+
+<AlbumPost {...album.data}>
+  <Content />
+</AlbumPost>
