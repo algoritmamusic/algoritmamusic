@@ -1,4 +1,3 @@
-~~~
 title: "Roster Rooster"
 
 artist: "AMGoPlus"
@@ -18,7 +17,7 @@ songwriter: "AMGoPlus"
 composer: "AMGoPlus"
 
 producer: "Algoritma Records"
-~~~
+
 
 Roster Rooster is a 2019 Dance / Electronic EP by AMGoPlus, released on August 20, 2019 under Algoritma Music Group.
 
