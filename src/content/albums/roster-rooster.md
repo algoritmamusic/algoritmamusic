@@ -7,7 +7,7 @@ releaseDate: 2019-08-20
 
 genre: "Dance / Electronic"
 
-cover: "/roster-rooster.png"
+cover: "/covers/roster-rooster.png"
 
 label: "Algoritma Music Group"
 
