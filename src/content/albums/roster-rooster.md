@@ -3,7 +3,7 @@ title: "Roster Rooster"
 
 description: "Roster Rooster is a 2019 Dance / Electronic EP by AMGoPlus, released under Algoritma Music Group."
 
-release: "Aug 20 2019"
+release: Aug 20 2019
 
 heroImage: "/blog-placeholder1.jpg"
 ---
