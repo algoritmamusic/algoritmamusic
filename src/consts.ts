@@ -2,4 +2,4 @@
 // You can import this data from anywhere in your site by using the `import` keyword.
 
 export const SITE_TITLE = "Algoritma Records";
-export const SITE_DESCRIPTION = "Algoritma Music Distribution";
+export const SITE_DESCRIPTION = "Algoritma Music Group";
