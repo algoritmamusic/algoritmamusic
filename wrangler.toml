@@ -16,6 +16,3 @@ database_id = "15fc5c3d-7d67-4d0d-9eaf-78c81e02698b"
 [[services]]
 binding = "LOGIN"
 service = "auth"
-
-[observability]
-enabled = true
