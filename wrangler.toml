@@ -1,12 +1,21 @@
+"$schema" = "./node_modules/wrangler/config-schema.json"
 name = "algoritmamusic"
-compatibility_date = "2025-10-08"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-15"
 compatibility_flags = ["nodejs_compat"]
-main = "./dist/_worker.js/index.js"
-upload_source_maps = true
 
-[assets]
-directory = "./dist"
-binding = "ASSETS"
+[[kv_namespaces]]
+binding = "SESSION"
+id = "073d3f5a2406448b82f04a3c50177a47"
+
+[[d1_databases]]
+binding = "DATABASE"
+database_name = "database"
+database_id = "15fc5c3d-7d67-4d0d-9eaf-78c81e02698b"
+
+[[services]]
+binding = "LOGIN"
+service = "auth"
 
 [observability]
 enabled = true
