@@ -1,15 +1,15 @@
 # Developer - Astro Agency & Portfolio Theme
 
-[![Lucenta theme preview](./preview.webp)](https://lucenta.xocoweb.workers.dev/)
+[![Lucenta theme preview](./preview.webp)](https://algoritmamusic.web.id/)
 
 [![Astro 7](https://img.shields.io/badge/Astro-7-FF5D01?style=for-the-badge&logo=astro&logoColor=white)](https://astro.build/)
 [![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Configured-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-84cc16?style=for-the-badge)](./LICENSE)
 
-**Live preview:** https://lucenta.xocoweb.workers.dev/
+**Live preview:** https://algoritmamusic.web.id/
 
-Lucenta is a free Astro theme for design studios, creative agencies and portfolios that want the work to do the talking. It is simple in structure and loud in execution: heavy, tightly set headlines, full-bleed case-study imagery, and every project painted in its own colour. Work, people and the journal are linked content collections, and the output is static.
+Developer is a free Astro theme for design studios, creative agencies and portfolios that want the work to do the talking. It is simple in structure and loud in execution: heavy, tightly set headlines, full-bleed case-study imagery, and every project painted in its own colour. Work, people and the journal are linked content collections, and the output is static.
 
 ## Features
 
@@ -83,7 +83,7 @@ The bundled demo content is fictional: the studio, its clients, people, testimon
 
 ## Support
 
-Lucenta is free and provided as-is. Bug reports and questions are welcome as [GitHub issues](https://github.com/xocothemes/lucenta/issues); custom design and feature work is not included. See [CONTRIBUTING.md](./CONTRIBUTING.md) to propose a change, and [CHANGELOG.md](./CHANGELOG.md) for release history.
+Developer is free and provided as-is. Bug reports and questions are welcome as [GitHub issues](https://github.com/algoritmamusic/developer/issues); custom design and feature work is not included. See [CONTRIBUTING.md](./CONTRIBUTING.md) to propose a change, and [CHANGELOG.md](./CHANGELOG.md) for release history.
 
 ## License
 
