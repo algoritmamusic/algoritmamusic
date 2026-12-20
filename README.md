@@ -1,4 +1,4 @@
-# Lucenta - Astro Agency & Portfolio Theme
+# Developer - Astro Agency & Portfolio Theme
 
 [![Lucenta theme preview](./preview.webp)](https://lucenta.xocoweb.workers.dev/)
 
