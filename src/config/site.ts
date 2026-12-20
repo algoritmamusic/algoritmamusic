@@ -8,13 +8,13 @@ export const siteConfig = {
   /** A sentence under the logo in the footer. */
   summary:
     "An independent music entertainment in Jakarta and Sukabumi, building brands, promote and packaging that are impossible to scroll past.",
-  title: "Lucenta - An Astro theme for design studios, agencies and portfolios",
+  title: "Algoritma Music Group - Official Website",
   description:
     "AMG is an independent brand and organize music production in Jakarta and Sukabumi. We make identities, promote, packaging and campaigns for artists that would rather be seen.",
   siteUrl: "https://algoritmamusic.web.id",
   language: "en",
-  locale: "en_GB",
-  dateLocale: "en-GB",
+  locale: "en_US",
+  dateLocale: "en-US",
   socialImage: "/og-image.png",
   email: "email@algoritmamusic.web.id",
   /** The call to action in the header, the menu and the footer. */
