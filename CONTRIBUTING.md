@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for contributing to Lucenta.
+Thanks for contributing to Developer.
 
 ## Local Setup
 
