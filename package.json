@@ -1,0 +1,59 @@
+{
+  "name": "lucenta-astro-theme",
+  "description": "An Astro theme for design studios, creative agencies and portfolios: bold case studies in each project's own colour, a full-width work showcase, scroll-lit type, a filterable work index, services, a studio page, a journal and a project enquiry form.",
+  "type": "module",
+  "version": "1.0.1",
+  "author": "Andrei Alba",
+  "license": "MIT",
+  "private": true,
+  "keywords": [
+    "astro-theme",
+    "astro",
+    "agency",
+    "design-studio",
+    "creative-agency",
+    "portfolio",
+    "case-studies",
+    "branding",
+    "web-design",
+    "journal",
+    "tailwindcss"
+  ],
+  "homepage": "https://lucenta.xocoweb.workers.dev/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xocothemes/lucenta.git"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "check": "astro check",
+    "release:check": "npm run check && npm run build && npm run format:check",
+    "preview": "astro preview",
+    "astro": "astro",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "overrides": {
+    "yaml": "^2.8.3"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^24.19.5",
+    "prettier": "^3.10.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2"
+  }
+}
