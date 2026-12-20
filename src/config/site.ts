@@ -1,22 +1,22 @@
 import { services } from "@/config/services";
 
 export const siteConfig = {
-  name: "Lucenta",
+  name: "Algoritma Music Group",
   /** The company's full name, used in the footer and the legal line. */
-  legalName: "Lucenta Studio Ltd",
-  tagline: "Brand and digital design studio",
+  legalName: "Algoritma Music Group, Company. Ltd.",
+  tagline: "Publishing Entertainment",
   /** A sentence under the logo in the footer. */
   summary:
-    "An independent design studio in Lisbon and New York, building brands, websites and packaging that are impossible to scroll past.",
+    "An independent music entertainment in Jakarta and Sukabumi, building brands, promote and packaging that are impossible to scroll past.",
   title: "Lucenta - An Astro theme for design studios, agencies and portfolios",
   description:
-    "Lucenta is an independent brand and digital design studio in Lisbon and New York. We make identities, websites, packaging and campaigns for companies that would rather be seen.",
-  siteUrl: "https://lucenta.xocoweb.workers.dev",
+    "AMG is an independent brand and organize music production in Jakarta and Sukabumi. We make identities, promote, packaging and campaigns for artists that would rather be seen.",
+  siteUrl: "https://algoritmamusic.web.id",
   language: "en",
   locale: "en_GB",
   dateLocale: "en-GB",
   socialImage: "/og-image.png",
-  email: "hello@example.com",
+  email: "email@algoritmamusic.web.id",
   /** The call to action in the header, the menu and the footer. */
   action: { label: "Start a project", href: "/contact/" },
   /** The short line beside the status dot in the header and hero. Leave empty to hide both. */
