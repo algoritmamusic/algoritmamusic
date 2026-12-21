@@ -1,4 +1,4 @@
-# Developer - Astro Agency & Portfolio Theme
+# Development - Astro Agency & Portfolio Theme
 
 [![Lucenta theme preview](./preview.webp)](https://algoritmamusic.web.id/)
 
@@ -9,7 +9,7 @@
 
 **Live preview:** https://algoritmamusic.web.id/
 
-Developer is a free Astro theme for design studios, creative agencies and portfolios that want the work to do the talking. It is simple in structure and loud in execution: heavy, tightly set headlines, full-bleed case-study imagery, and every project painted in its own colour. Work, people and the journal are linked content collections, and the output is static.
+Development is a free Astro theme for design studios, creative agencies and portfolios that want the work to do the talking. It is simple in structure and loud in execution: heavy, tightly set headlines, full-bleed case-study imagery, and every project painted in its own colour. Work, people and the journal are linked content collections, and the output is static.
 
 ## Features
 
