@@ -1,4 +1,4 @@
-# Website Development - Astro Agency & Portfolio Theme
+# Website - Astro Agency & Portfolio Theme
 
 [![Lucenta theme preview](./preview.webp)](https://algoritmamusic.web.id/)
 
@@ -9,7 +9,7 @@
 
 **Live preview:** https://algoritmamusic.web.id/
 
-Development is a free Astro theme for design studios, creative agencies and portfolios that want the work to do the talking. It is simple in structure and loud in execution: heavy, tightly set headlines, full-bleed case-study imagery, and every project painted in its own colour. Work, people and the journal are linked content collections, and the output is static.
+Website is a free Astro theme for design studios, creative agencies and portfolios that want the work to do the talking. It is simple in structure and loud in execution: heavy, tightly set headlines, full-bleed case-study imagery, and every project painted in its own colour. Work, people and the journal are linked content collections, and the output is static.
 
 ## Features
 
@@ -83,7 +83,7 @@ The bundled demo content is fictional: the studio, its clients, people, testimon
 
 ## Support
 
-Developer is free and provided as-is. Bug reports and questions are welcome as [GitHub issues](https://github.com/algoritmamusic/developer/issues); custom design and feature work is not included. See [CONTRIBUTING.md](./CONTRIBUTING.md) to propose a change, and [CHANGELOG.md](./CHANGELOG.md) for release history.
+Website is free and provided as-is. Bug reports and questions are welcome as [GitHub issues](https://github.com/algoritmamusic/developer/issues); custom design and feature work is not included. See [CONTRIBUTING.md](./CONTRIBUTING.md) to propose a change, and [CHANGELOG.md](./CHANGELOG.md) for release history.
 
 ## License
 
